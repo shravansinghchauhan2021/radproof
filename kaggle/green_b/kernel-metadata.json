@@ -1,0 +1,16 @@
+{
+ "id": "shravansingh84/radproof-green-b",
+ "title": "radproof-green-b",
+ "code_file": "green_b.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "shravansingh84/radproof-split"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": []
+}

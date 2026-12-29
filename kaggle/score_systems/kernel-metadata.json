@@ -1,0 +1,16 @@
+{
+ "id": "shravansingh84/radproof-score-systems",
+ "title": "radproof-score-systems",
+ "code_file": "score_systems.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "shravansingh84/radproof-split"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": []
+}

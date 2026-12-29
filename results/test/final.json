@@ -1,0 +1,119 @@
+{
+ "untuned": {
+  "found": 95,
+  "missed": 317,
+  "invented": 124,
+  "sensitivity": 0.231,
+  "precision": 0.434,
+  "f1": 0.301,
+  "f1_95": [
+   0.252,
+   0.35
+  ],
+  "sick_flagged": "106/240",
+  "healthy_flagged": "37/398",
+  "different_reports": 216
+ },
+ "tuned": {
+  "found": 84,
+  "missed": 328,
+  "invented": 79,
+  "sensitivity": 0.204,
+  "precision": 0.515,
+  "f1": 0.292,
+  "f1_95": [
+   0.245,
+   0.339
+  ],
+  "sick_flagged": "98/240",
+  "healthy_flagged": "29/398",
+  "different_reports": 161
+ },
+ "f1 gain from training, 95%": [
+  -0.063,
+  0.044
+ ],
+ "checker on planted mistakes": {
+  "all": 0.773,
+  "presence": 0.808,
+  "borrowed": 0.758,
+  "side": 0.505
+ },
+ "untrained MedSigLIP on planted mistakes": {
+  "all": 0.637,
+  "presence": 0.626,
+  "borrowed": 0.729,
+  "side": 0.543
+ },
+ "checker on the AI's real disease claims": {
+  "auroc": 0.649,
+  "95": [
+   0.563,
+   0.723
+  ]
+ },
+ "checker spotting findings the report left out": 0.809,
+ "report alone": {
+  "found": 84,
+  "missed": 327,
+  "invented": 78,
+  "f1": 0.293
+ },
+ "with second look": {
+  "found": 133,
+  "missed": 278,
+  "invented": 189,
+  "f1": 0.363
+ },
+ "website flags": {
+  "wrong claims doubted": "38/78",
+  "right claims doubted": "23/84",
+  "suggestions right": "37/100"
+ },
+ "checker by finding": {
+  "effusion": [
+   0.909,
+   27
+  ],
+  "consolidation": [
+   0.83,
+   7
+  ],
+  "edema": [
+   0.905,
+   13
+  ],
+  "cardiomegaly": [
+   0.906,
+   48
+  ],
+  "atelectasis": [
+   0.823,
+   58
+  ],
+  "opacity": [
+   0.813,
+   80
+  ],
+  "nodule": [
+   0.66,
+   21
+  ],
+  "granuloma": [
+   0.725,
+   69
+  ],
+  "fracture": [
+   0.658,
+   19
+  ],
+  "emphysema": [
+   0.679,
+   34
+  ],
+  "scarring": [
+   0.77,
+   35
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+.env
+data/
+__pycache__/
+.pytest_cache/
+*.safetensors
+*.pt
+.venv/
+kaggle/**/__pycache__/
+# results: only the small summaries are published
+results/*
+!results/final_round2.json
+!results/frozen_round2.json
+!results/frozen.json
+!results/demo_ids.json
+!results/test/
+results/test/*
+!results/test/final.json
+!results/test/after_test.json

@@ -1,0 +1,9 @@
+{
+ "frozen_at": "2026-12-29, chosen on practice patients only, before any score of these test drafts was computed",
+ "note": "Second locked-test run. The first (2026-12-27) used an earlier trained writer; both are reported.",
+ "writer": "MedGemma 1.5 4B + QLoRA adapters from epoch 1 and epoch 2, guided by the detector, 12 drafts each (24 per patient), temperature 1.0, top_p 0.95",
+ "detector": "MedSigLIP features + one logistic regression per finding; cut-off from training-patient cross-validation plus a per-finding shift: effusion 0, atelectasis 0.25, all others 0.5",
+ "draft_choice": "keep drafts whose disease findings match the detector; among them pick the highest mean RadGraph-fact agreement with the other drafts and training reports with the same findings, + 0.3 x checklist coverage (lungs, heart, mediastinum, effusion, pneumothorax, bones) - 0.1 x extra positive findings",
+ "practice_scores_unseen_239_or_all_319": {"original": {"radgraph": 0.3309, "chexbert14": 0.5123, "chexbert5": 0.5079, "rougeL": 0.2894, "green_239": 0.5848}, "ours": {"radgraph": 0.3421, "chexbert14": 0.5487, "chexbert5": 0.555, "rougeL": 0.3116, "green_239": 0.5961}},
+ "baseline": "original MedGemma 1.5, plain prompt, results/test/test_untuned.json"
+}

@@ -1,0 +1,8 @@
+{
+ "frozen_at": "2026-12-27 20:20 IST, before any locked-test report or score was read",
+ "report_writer": "balanced training, round 2",
+ "checker": "three mirrored checkers averaged, asked 'There is X.', corrected by training-set rates",
+ "main_measure": "finding F1, trained vs untrained",
+ "second_look_for_f1": {"doubt": 0.025, "suggest": 0.25},
+ "website_flags": {"doubt": 0.15, "suggest": 0.3}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "shravansingh84/radproof-image-features",
+ "title": "radproof-image-features",
+ "code_file": "image_features.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "shravansingh84/radproof-split",
+  "raddar/chest-xrays-indiana-university"
+ ],
+ "kernel_sources": [
+  "shravansingh84/radproof-fetch-models"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

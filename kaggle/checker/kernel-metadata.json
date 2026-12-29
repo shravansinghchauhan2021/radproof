@@ -1,0 +1,19 @@
+{
+ "id": "shravansingh84/radproof-checker",
+ "title": "radproof-checker",
+ "code_file": "checker.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "shravansingh84/radproof-split"
+ ],
+ "kernel_sources": [
+  "shravansingh84/radproof-fetch-models",
+  "shravansingh84/radproof-image-features"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

@@ -1,0 +1,20 @@
+{
+ "id": "shravansingh84/radproof-reports-rehearsal",
+ "title": "radproof-reports-rehearsal",
+ "code_file": "reports.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "shravansingh84/radproof-split",
+  "raddar/chest-xrays-indiana-university"
+ ],
+ "kernel_sources": [
+  "shravansingh84/radproof-fetch-models",
+  "shravansingh84/radproof-reports-balanced"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

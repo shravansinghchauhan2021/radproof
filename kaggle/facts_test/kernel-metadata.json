@@ -1,0 +1,17 @@
+{
+ "id": "shravansingh84/radproof-facts-test",
+ "title": "radproof-facts-test",
+ "code_file": "facts_test.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "shravansingh84/radproof-guided-test",
+  "shravansingh84/radproof-facts"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

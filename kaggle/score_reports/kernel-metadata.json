@@ -1,0 +1,19 @@
+{
+ "id": "shravansingh84/radproof-score-reports",
+ "title": "radproof-score-reports",
+ "code_file": "score_reports.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "shravansingh84/radproof-split"
+ ],
+ "kernel_sources": [
+  "shravansingh84/radproof-reports",
+  "shravansingh84/radproof-reports-balanced"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

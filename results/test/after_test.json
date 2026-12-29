@@ -1,0 +1,72 @@
+{
+ "untrained writer": {
+  "found": 95,
+  "missed": 316,
+  "invented": 124,
+  "f1": 0.302,
+  "f1_95": [
+   0.252,
+   0.35
+  ]
+ },
+ "trained writer": {
+  "found": 84,
+  "missed": 327,
+  "invented": 78,
+  "f1": 0.293,
+  "f1_95": [
+   0.246,
+   0.34
+  ]
+ },
+ "untrained writer + second look": {
+  "found": 136,
+  "missed": 275,
+  "invented": 222,
+  "f1": 0.354,
+  "f1_95": [
+   0.305,
+   0.399
+  ]
+ },
+ "trained writer + second look": {
+  "found": 133,
+  "missed": 278,
+  "invented": 189,
+  "f1": 0.363,
+  "f1_95": [
+   0.314,
+   0.408
+  ]
+ },
+ "checker alone": {
+  "found": 86,
+  "missed": 325,
+  "invented": 140,
+  "f1": 0.27,
+  "f1_95": [
+   0.221,
+   0.32
+  ]
+ },
+ "gain: trained writer + second look over trained writer, 95%": [
+  0.035,
+  0.105
+ ],
+ "gain: trained writer + second look over untrained writer, 95%": [
+  0.01,
+  0.113
+ ],
+ "gain: untrained writer + second look over untrained writer, 95%": [
+  0.02,
+  0.084
+ ],
+ "gain: trained writer + second look over checker alone, 95%": [
+  0.061,
+  0.126
+ ],
+ "gain: trained writer + second look over untrained writer + second look, 95%": [
+  -0.025,
+  0.043
+ ]
+}

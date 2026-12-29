@@ -1,0 +1,7 @@
+{
+ "what": "Second locked-test run, 638 test patients, rule frozen in results/frozen_round2.json before scoring",
+ "original MedGemma 1.5, plain prompt": {"radgraph_f1": 0.3227, "chexbert_f1_14": 0.4891, "chexbert_f1_5": 0.4575, "rougeL": 0.2883, "green": 0.5857, "finding_f1": 0.301},
+ "RadProof: fine-tuned + detector + locked draft choice": {"radgraph_f1": 0.3305, "chexbert_f1_14": 0.517, "chexbert_f1_5": 0.4881, "rougeL": 0.3099, "green": 0.6035, "finding_f1": 0.425},
+ "paired 95% ranges (ours minus original, bootstrap over patients)": {"green": [0.0033, 0.0315], "radgraph_f1": [-0.0028, 0.0185]},
+ "green error counts": {"original": {"false findings": 394, "missed findings": 1134, "matched": 1943}, "ours": {"false findings": 349, "missed findings": 1063, "matched": 1936}}
+}

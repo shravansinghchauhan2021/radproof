@@ -1,0 +1,6 @@
+# Render Blueprint: one free static site. The demo shows saved results; no AI runs on it.
+services:
+  - type: web
+    name: radproof
+    runtime: static
+    staticPublishPath: ./web

@@ -1,0 +1,19 @@
+{
+ "id": "shravansingh84/radproof-facts-drafts",
+ "title": "radproof-facts-drafts",
+ "code_file": "facts_drafts.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "shravansingh84/radproof-split"
+ ],
+ "kernel_sources": [
+  "shravansingh84/radproof-reports-guided",
+  "shravansingh84/radproof-facts"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

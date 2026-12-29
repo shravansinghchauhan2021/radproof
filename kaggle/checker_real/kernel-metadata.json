@@ -1,0 +1,20 @@
+{
+ "id": "shravansingh84/radproof-checker-real",
+ "title": "radproof-checker-real",
+ "code_file": "checker_real.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "shravansingh84/radproof-split"
+ ],
+ "kernel_sources": [
+  "shravansingh84/radproof-fetch-models",
+  "shravansingh84/radproof-image-features",
+  "shravansingh84/radproof-checker-mirror"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

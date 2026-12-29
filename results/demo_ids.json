@@ -1,0 +1,29 @@
+{
+ "note": "24 locked-test patients drawn at random (seed 0) when the demo was first built: 18 where the AIs flagged disease, 6 where they did not. Kept so the demo shows the same X-rays.",
+ "ids": [
+  "CXR794",
+  "CXR3848",
+  "CXR1423",
+  "CXR557",
+  "CXR14",
+  "CXR619",
+  "CXR2047",
+  "CXR3348",
+  "CXR2069",
+  "CXR3570",
+  "CXR699",
+  "CXR1678",
+  "CXR3735",
+  "CXR3189",
+  "CXR591",
+  "CXR3803",
+  "CXR738",
+  "CXR3116",
+  "CXR696",
+  "CXR2931",
+  "CXR2123",
+  "CXR2840",
+  "CXR2615",
+  "CXR1276"
+ ]
+}
